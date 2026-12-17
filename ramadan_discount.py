@@ -1,4 +1,4 @@
-# Ramadan Student Fee Discount Calculator
+# Student Fee Discount Calculator
 
 origfee = float(input("How much is the student's monthly fee (Afg): "))
 ramdisc = float(input("How much Ramadan discount is given (%): "))
