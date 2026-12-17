@@ -4,7 +4,7 @@ A web and command-line Python calculator built by **Mohib Rahman Emran (MRE)** t
 
 ## Live Web App
 Test the calculator directly in your browser (no installation required):
-**[Open MRE Calculator](https://streamlit.app)**
+**[Open MRE Calculator](https://student-discount-calculator-qe6ak5ufbdlhoz94gvpwiy.streamlit.app/)**
 
 ## How It Works
 1. Enter the student's original monthly fee in `Afg`.
@@ -13,9 +13,10 @@ Test the calculator directly in your browser (no installation required):
 
 ## Project Files
 * `app.py` — Interactive Streamlit web application
-* `ramadan_discount.py` — Command-line Python script for terminal or IDLE
+* `student_discount_calculator.py` — Command-line Python script for terminal or IDLE
 * `requirements.txt` — Dependencies for cloud deployment
 
 ## Run Locally (Command Line)
 ```bash
-python ramadan_discount.py
+python student_discount_calculator.py
+```
